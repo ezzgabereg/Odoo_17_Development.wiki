@@ -6,7 +6,7 @@ The default configuration for the Odoo ‘deb’ package is to use the PostgreSQ
 `$ sudo apt install postgresql -y`<br><br>
 
 ### Repository <br>
-**Odoo S.A. provides a repository that can be used to install the Community edition by executing the following commands:**<br>
+**Odoo S.A. provides a repository that can be used to install the Community edition by executing the following commands:**<br><br>
 `$ wget -q -O - https://nightly.odoo.com/odoo.key | sudo gpg --dearmor -o /usr/share/keyrings/odoo-archive-keyring.gpg`<br>
 
 `$ echo 'deb [signed-by=/usr/share/keyrings/odoo-archive-keyring.gpg] https://nightly.odoo.com/17.0/nightly/deb/ ./' | sudo tee /etc/apt/sources.list.d/odoo.list`<br>
