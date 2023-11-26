@@ -13,3 +13,12 @@ The default configuration for the Odoo ‘deb’ package is to use the PostgreSQ
 `$ sudo apt-get update && sudo apt-get install odoo`<br><br>
 Use the usual apt-get upgrade command to keep the installation up-to-date.<br><br>
 
+# Distribution package <br><br>
+### Instead of using the repository, packages for both the Community and Enterprise editions can be downloaded from the [Odoo download page](https://www.odoo.com/page/download).<br><br>
+
+**Once downloaded, execute the following commands as root to install Odoo as a service, create the necessary PostgreSQL user, and automatically start the server:**<br><br>
+
+`# dpkg -i <path_to_installation_package>` _# this probably fails with missing dependencies_ <br><br>
+`# apt-get install -f` _# should install the missing dependencies_ <br><br>
+`# dpkg -i <path_to_installation_package>`
+
